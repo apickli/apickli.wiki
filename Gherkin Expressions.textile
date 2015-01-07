@@ -3,6 +3,7 @@
 
 GIVEN I set {Content-Type} {header|querystring} to {application/json}
 AND I set body to {value}
+AND I have oauth token
 WHEN I {GET|POST to|PUT|DELETE} {/customers/1234}
 THEN
 AND response code should {NOT} be {200}
