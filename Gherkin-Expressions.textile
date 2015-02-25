@@ -12,7 +12,7 @@ I {GET|POST to|PUT|DELETE} {/customers/1234}
 
 THEN
 response header {Content-Type} should {NOT} exist
-response body should {NOT} be valid {XML|JSON}
+response body should be valid {XML|JSON}
 response code should {NOT} be {200}
 response header {Content-Type} should {NOT} be {regex}
 response body should {NOT} contain {regex}
