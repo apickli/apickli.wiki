@@ -8,7 +8,7 @@ I have bearer token {variable}
 I have basic authentication credentials {user} and {pass}
 
 WHEN 
-I {GET|POST to|PUT|DELETE} {/customers/1234}
+I {GET|POST|PUT|DELETE} {/customers/1234}
 
 THEN
 response header {Content-Type} should {NOT} exist
