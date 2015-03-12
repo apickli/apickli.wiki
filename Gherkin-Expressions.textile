@@ -4,6 +4,7 @@
 GIVEN 
 I set {Content-Type} {header|querystring} to {application/json}
 I set body to {value}
+I pipe contents of file {path} to body
 I have bearer token {variable}
 I have basic authentication credentials {user} and {pass}
 
