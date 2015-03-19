@@ -18,7 +18,7 @@ response code should {NOT} be {200}
 response header {Content-Type} should {NOT} be {regex}
 response body should {NOT} contain {regex}
 response body path {jsonpath|xpath} should {NOT} be {regex}
-I store the value of {Content-Type} response header as {variable} in {feature|scenario} scope
-I store the value of body path {jsonpath|xpath} as {variable} in {feature|scenario} scope
+I store the value of {Content-Type} response header as {variable} in scenario scope
+I store the value of body path {jsonpath|xpath} as {variable} in scenario scope
 
 ***
